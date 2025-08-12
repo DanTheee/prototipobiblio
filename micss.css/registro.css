@@ -1,0 +1,62 @@
+body {
+    background-color: #41B883;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-container {
+    background-color: #e0e0e0;
+    padding: 30px 40px;
+    border-radius: 20px;
+    width: 250px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.terminos {
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 10px 0;
+    margin-top: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
